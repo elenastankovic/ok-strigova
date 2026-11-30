@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:53:43.359Z",
+  "generatedAt": "2026-11-30T17:58:06.024Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,7 +8,7 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "30. studenog 2026., 9,56"
+      "lastChange": "30. studenog 2026., 18,31"
     },
     {
       "id": "osmz",
@@ -7694,32 +7694,6 @@
       ]
     },
     {
-      "id": "osvz-4513",
-      "site": "osvz",
-      "sourceId": 4513,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4513",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 9,
-      "roundDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "number": 58,
-      "home": "ŽOK Kaštel 2",
-      "away": "OK Cratis Varaždin 2",
-      "status": "tbd",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": null,
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
       "id": "osvz-4514",
       "site": "osvz",
       "sourceId": 4514,
@@ -7734,32 +7708,6 @@
       "number": 59,
       "home": "OK Vinica",
       "away": "ŽOK Ivanec 3",
-      "status": "tbd",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": null,
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
-      "id": "osvz-4515",
-      "site": "osvz",
-      "sourceId": 4515,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4515",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 9,
-      "roundDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "number": 60,
-      "home": "ŽOK Toplice",
-      "away": "OK Bedex 2",
       "status": "tbd",
       "result": null,
       "sets": [],
@@ -7974,6 +7922,32 @@
       "clubTeams": []
     },
     {
+      "id": "osvz-4513",
+      "site": "osvz",
+      "sourceId": 4513,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4513",
+      "competitionId": "osvz-152",
+      "group": null,
+      "round": 9,
+      "roundDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "number": 58,
+      "home": "ŽOK Kaštel 2",
+      "away": "OK Cratis Varaždin 2",
+      "status": "scheduled",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": "2026-12-05T12:00",
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
       "id": "osvz-4985",
       "site": "osvz",
       "sourceId": 4985,
@@ -8067,6 +8041,32 @@
       "sets": [],
       "winner": null,
       "scheduledAt": "2026-12-05T13:00",
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
+      "id": "osvz-4515",
+      "site": "osvz",
+      "sourceId": 4515,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4515",
+      "competitionId": "osvz-152",
+      "group": null,
+      "round": 9,
+      "roundDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "number": 60,
+      "home": "ŽOK Toplice",
+      "away": "OK Bedex 2",
+      "status": "scheduled",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": "2026-12-05T14:00",
       "venue": null,
       "referees": [],
       "durationMinutes": null,
