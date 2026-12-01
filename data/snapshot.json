@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:50:19.457Z",
+  "generatedAt": "2026-12-01T07:07:15.855Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -14,7 +14,7 @@
       "id": "osmz",
       "name": "Odbojkaški savez Međimurske županije",
       "baseUrl": "https://www.osmz.hr",
-      "lastChange": "29. studenog 2026., 22,04"
+      "lastChange": "30. studenog 2026., 22,59"
     }
   ],
   "competitions": [
@@ -7534,32 +7534,6 @@
       ]
     },
     {
-      "id": "osmz-277",
-      "site": "osmz",
-      "sourceId": 277,
-      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=277",
-      "competitionId": "osmz-22",
-      "group": null,
-      "round": 9,
-      "roundDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "number": 50,
-      "home": "OK Nedelišće Elting 3",
-      "away": "ŽOK Kaštel 4",
-      "status": "tbd",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": null,
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
       "id": "osmz-278",
       "site": "osmz",
       "sourceId": 278,
@@ -7989,6 +7963,32 @@
       "sets": [],
       "winner": null,
       "scheduledAt": "2026-12-05T13:00",
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
+      "id": "osmz-277",
+      "site": "osmz",
+      "sourceId": 277,
+      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=277",
+      "competitionId": "osmz-22",
+      "group": null,
+      "round": 9,
+      "roundDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "number": 50,
+      "home": "OK Nedelišće Elting 3",
+      "away": "ŽOK Kaštel 4",
+      "status": "scheduled",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": "2026-12-05T13:15",
       "venue": null,
       "referees": [],
       "durationMinutes": null,
