@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:07:15.855Z",
+  "generatedAt": "2026-12-01T13:06:15.823Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,13 +8,13 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "30. studenog 2026., 21,51"
+      "lastChange": "1. prosinca 2026., 12,27"
     },
     {
       "id": "osmz",
       "name": "Odbojkaški savez Međimurske županije",
       "baseUrl": "https://www.osmz.hr",
-      "lastChange": "30. studenog 2026., 22,59"
+      "lastChange": "1. prosinca 2026., 10,38"
     }
   ],
   "competitions": [
@@ -7534,32 +7534,6 @@
       ]
     },
     {
-      "id": "osmz-278",
-      "site": "osmz",
-      "sourceId": 278,
-      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=278",
-      "competitionId": "osmz-22",
-      "group": null,
-      "round": 9,
-      "roundDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "number": 51,
-      "home": "OK Totovec 2",
-      "away": "OK Čakovec 2",
-      "status": "tbd",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": null,
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
       "id": "osmz-279",
       "site": "osmz",
       "sourceId": 279,
@@ -8015,6 +7989,32 @@
       "sets": [],
       "winner": null,
       "scheduledAt": "2026-12-05T14:00",
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
+      "id": "osmz-278",
+      "site": "osmz",
+      "sourceId": 278,
+      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=278",
+      "competitionId": "osmz-22",
+      "group": null,
+      "round": 9,
+      "roundDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "number": 51,
+      "home": "OK Totovec 2",
+      "away": "OK Čakovec 2",
+      "status": "scheduled",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": "2026-12-05T15:00",
       "venue": null,
       "referees": [],
       "durationMinutes": null,
