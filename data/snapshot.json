@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:06:15.823Z",
+  "generatedAt": "2026-12-01T18:48:52.974Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,13 +8,13 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "1. prosinca 2026., 12,27"
+      "lastChange": "1. prosinca 2026., 18,18"
     },
     {
       "id": "osmz",
       "name": "Odbojkaški savez Međimurske županije",
       "baseUrl": "https://www.osmz.hr",
-      "lastChange": "1. prosinca 2026., 10,38"
+      "lastChange": "1. prosinca 2026., 15,40"
     }
   ],
   "competitions": [
@@ -7560,32 +7560,6 @@
       "clubTeams": []
     },
     {
-      "id": "osmz-280",
-      "site": "osmz",
-      "sourceId": 280,
-      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=280",
-      "competitionId": "osmz-22",
-      "group": null,
-      "round": 9,
-      "roundDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "number": 53,
-      "home": "OK Čakovec",
-      "away": "ŽOK Kaštel 3",
-      "status": "tbd",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": null,
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
       "id": "osmz-281",
       "site": "osmz",
       "sourceId": 281,
@@ -7600,7 +7574,7 @@
       "number": 54,
       "home": "ŽOK Kaštel 5",
       "away": "OK Štrigova 3",
-      "status": "tbd",
+      "status": "postponed",
       "result": null,
       "sets": [],
       "winner": null,
@@ -7608,7 +7582,7 @@
       "venue": null,
       "referees": [],
       "durationMinutes": null,
-      "note": null,
+      "note": "odgođeno",
       "clubTeams": [
         "OK Štrigova 3"
       ]
@@ -7811,6 +7785,32 @@
       "sets": [],
       "winner": null,
       "scheduledAt": "2026-12-05T11:00",
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
+      "id": "osmz-280",
+      "site": "osmz",
+      "sourceId": 280,
+      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=280",
+      "competitionId": "osmz-22",
+      "group": null,
+      "round": 9,
+      "roundDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "number": 53,
+      "home": "OK Čakovec",
+      "away": "ŽOK Kaštel 3",
+      "status": "scheduled",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": "2026-12-05T11:30",
       "venue": null,
       "referees": [],
       "durationMinutes": null,
