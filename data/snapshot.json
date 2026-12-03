@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:57:20.214Z",
+  "generatedAt": "2026-12-03T20:52:36.140Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,7 +8,7 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "1. prosinca 2026., 18,18"
+      "lastChange": "3. prosinca 2026., 15,09"
     },
     {
       "id": "osmz",
@@ -8193,7 +8193,10 @@
       "winner": null,
       "scheduledAt": "2026-12-06T09:00",
       "venue": "Dvorana OŠ Gornji Kneginec",
-      "referees": [],
+      "referees": [
+        "Ema Mašić",
+        "Paola Ribić"
+      ],
       "durationMinutes": null,
       "note": null,
       "clubTeams": [
@@ -8245,7 +8248,10 @@
       "winner": null,
       "scheduledAt": "2026-12-06T10:00",
       "venue": "Dvorana OŠ Gornji Kneginec",
-      "referees": [],
+      "referees": [
+        "Ema Mašić",
+        "Paola Ribić"
+      ],
       "durationMinutes": null,
       "note": null,
       "clubTeams": [
@@ -8373,7 +8379,10 @@
       "winner": null,
       "scheduledAt": "2026-12-06T12:00",
       "venue": "Dvorana OŠ Gornji Kneginec",
-      "referees": [],
+      "referees": [
+        "Ema Mašić",
+        "Paola Ribić"
+      ],
       "durationMinutes": null,
       "note": null,
       "clubTeams": [
