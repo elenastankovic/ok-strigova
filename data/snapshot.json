@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:52:36.140Z",
+  "generatedAt": "2026-12-04T10:32:52.068Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,13 +8,13 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "3. prosinca 2026., 15,09"
+      "lastChange": "3. prosinca 2026., 23,44"
     },
     {
       "id": "osmz",
       "name": "Odbojkaški savez Međimurske županije",
       "baseUrl": "https://www.osmz.hr",
-      "lastChange": "2. prosinca 2026., 10,59"
+      "lastChange": "3. prosinca 2026., 22,42"
     }
   ],
   "competitions": [
@@ -814,16 +814,16 @@
               "rank": 2,
               "team": "OK Plavi 3",
               "teamSourceId": 8,
-              "played": 7,
-              "won": 6,
+              "played": 8,
+              "won": 7,
               "lost": 1,
-              "setsWon": 18,
+              "setsWon": 21,
               "setsLost": 3,
-              "setRatio": 6,
-              "pointsWon": 503,
-              "pointsLost": 253,
-              "pointRatio": 1.9881,
-              "points": 18,
+              "setRatio": 7,
+              "pointsWon": 578,
+              "pointsLost": 293,
+              "pointRatio": 1.9727,
+              "points": 21,
               "isClub": false
             },
             {
@@ -894,15 +894,15 @@
               "rank": 7,
               "team": "OK Plavi 4",
               "teamSourceId": 50,
-              "played": 7,
+              "played": 8,
               "won": 4,
-              "lost": 3,
+              "lost": 4,
               "setsWon": 13,
-              "setsLost": 14,
-              "setRatio": 0.9286,
-              "pointsWon": 557,
-              "pointsLost": 575,
-              "pointRatio": 0.9687,
+              "setsLost": 17,
+              "setRatio": 0.7647,
+              "pointsWon": 597,
+              "pointsLost": 650,
+              "pointRatio": 0.9185,
               "points": 10,
               "isClub": false
             },
@@ -7506,32 +7506,6 @@
       ]
     },
     {
-      "id": "osmz-279",
-      "site": "osmz",
-      "sourceId": 279,
-      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=279",
-      "competitionId": "osmz-22",
-      "group": null,
-      "round": 9,
-      "roundDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "number": 52,
-      "home": "OK Plavi 4",
-      "away": "OK Plavi 3",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-03T21:30",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
       "id": "osmz-276",
       "site": "osmz",
       "sourceId": 276,
@@ -7558,6 +7532,48 @@
       "clubTeams": [
         "OK Štrigova 2"
       ]
+    },
+    {
+      "id": "osmz-279",
+      "site": "osmz",
+      "sourceId": 279,
+      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=279",
+      "competitionId": "osmz-22",
+      "group": null,
+      "round": 9,
+      "roundDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "number": 52,
+      "home": "OK Plavi 4",
+      "away": "OK Plavi 3",
+      "status": "played",
+      "result": {
+        "home": 0,
+        "away": 3
+      },
+      "sets": [
+        {
+          "home": 12,
+          "away": 25
+        },
+        {
+          "home": 16,
+          "away": 25
+        },
+        {
+          "home": 12,
+          "away": 25
+        }
+      ],
+      "winner": "away",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
     },
     {
       "id": "osmz-281",
