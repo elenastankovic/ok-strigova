@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:55:47.815Z",
+  "generatedAt": "2026-12-06T14:10:32.869Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,7 +8,7 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "5. prosinca 2026., 21,20"
+      "lastChange": "6. prosinca 2026., 13,22"
     },
     {
       "id": "osmz",
@@ -64,6 +64,22 @@
             },
             {
               "rank": 3,
+              "team": "ŽOK Ivanec 3",
+              "teamSourceId": 7,
+              "played": 6,
+              "won": 5,
+              "lost": 1,
+              "setsWon": 15,
+              "setsLost": 6,
+              "setRatio": 2.5,
+              "pointsWon": 501,
+              "pointsLost": 418,
+              "pointRatio": 1.1986,
+              "points": 15,
+              "isClub": false
+            },
+            {
+              "rank": 4,
               "team": "ŽOK Ivanec 2",
               "teamSourceId": 87,
               "played": 7,
@@ -79,7 +95,7 @@
               "isClub": false
             },
             {
-              "rank": 4,
+              "rank": 5,
               "team": "OK Cratis Varaždin 2",
               "teamSourceId": 56,
               "played": 8,
@@ -92,22 +108,6 @@
               "pointsLost": 721,
               "pointRatio": 1.0374,
               "points": 13,
-              "isClub": false
-            },
-            {
-              "rank": 5,
-              "team": "ŽOK Ivanec 3",
-              "teamSourceId": 7,
-              "played": 5,
-              "won": 4,
-              "lost": 1,
-              "setsWon": 12,
-              "setsLost": 6,
-              "setRatio": 2,
-              "pointsWon": 424,
-              "pointsLost": 358,
-              "pointRatio": 1.1844,
-              "points": 12,
               "isClub": false
             },
             {
@@ -176,22 +176,6 @@
             },
             {
               "rank": 10,
-              "team": "OK Vinica",
-              "teamSourceId": 93,
-              "played": 8,
-              "won": 3,
-              "lost": 5,
-              "setsWon": 15,
-              "setsLost": 18,
-              "setRatio": 0.8333,
-              "pointsWon": 715,
-              "pointsLost": 655,
-              "pointRatio": 1.0916,
-              "points": 10,
-              "isClub": false
-            },
-            {
-              "rank": 11,
               "team": "OK Cratis Varaždin 3",
               "teamSourceId": 1,
               "played": 8,
@@ -203,6 +187,22 @@
               "pointsWon": 688,
               "pointsLost": 719,
               "pointRatio": 0.9569,
+              "points": 10,
+              "isClub": false
+            },
+            {
+              "rank": 11,
+              "team": "OK Vinica",
+              "teamSourceId": 93,
+              "played": 9,
+              "won": 3,
+              "lost": 6,
+              "setsWon": 15,
+              "setsLost": 21,
+              "setRatio": 0.7143,
+              "pointsWon": 775,
+              "pointsLost": 732,
+              "pointRatio": 1.0587,
               "points": 10,
               "isClub": false
             },
@@ -628,81 +628,81 @@
           "standings": [
             {
               "rank": 1,
-              "team": "OK Vinica",
-              "teamSourceId": 79,
-              "played": 2,
-              "won": 2,
-              "lost": 0,
-              "setsWon": 4,
-              "setsLost": 2,
-              "setRatio": 2,
-              "pointsWon": 80,
-              "pointsLost": 93,
-              "pointRatio": 0.8602,
-              "points": 4,
-              "isClub": false
-            },
-            {
-              "rank": 2,
               "team": "OK Štrigova",
               "teamSourceId": 63,
-              "played": 1,
-              "won": 1,
+              "played": 4,
+              "won": 4,
               "lost": 0,
-              "setsWon": 2,
-              "setsLost": 1,
-              "setRatio": 2,
-              "pointsWon": 66,
-              "pointsLost": 59,
-              "pointRatio": 1.1186,
-              "points": 2,
+              "setsWon": 8,
+              "setsLost": 2,
+              "setRatio": 4,
+              "pointsWon": 222,
+              "pointsLost": 161,
+              "pointRatio": 1.3789,
+              "points": 8,
               "isClub": true
             },
             {
+              "rank": 2,
+              "team": "OK Nedelišće Elting",
+              "teamSourceId": 75,
+              "played": 4,
+              "won": 3,
+              "lost": 1,
+              "setsWon": 7,
+              "setsLost": 4,
+              "setRatio": 1.75,
+              "pointsWon": 232,
+              "pointsLost": 219,
+              "pointRatio": 1.0594,
+              "points": 6,
+              "isClub": false
+            },
+            {
               "rank": 3,
-              "team": "OK Kneginec",
-              "teamSourceId": 36,
-              "played": 0,
-              "won": 0,
-              "lost": 0,
-              "setsWon": 0,
-              "setsLost": 0,
-              "setRatio": null,
-              "pointsWon": 0,
-              "pointsLost": 0,
-              "pointRatio": null,
-              "points": 0,
+              "team": "OK Vinica",
+              "teamSourceId": 79,
+              "played": 5,
+              "won": 3,
+              "lost": 2,
+              "setsWon": 8,
+              "setsLost": 6,
+              "setRatio": 1.3333,
+              "pointsWon": 231,
+              "pointsLost": 258,
+              "pointRatio": 0.8953,
+              "points": 6,
               "isClub": false
             },
             {
               "rank": 4,
               "team": "OK Bedex",
               "teamSourceId": 74,
-              "played": 2,
-              "won": 0,
-              "lost": 2,
-              "setsWon": 2,
-              "setsLost": 4,
-              "setRatio": 0.5,
-              "pointsWon": 93,
-              "pointsLost": 80,
-              "pointRatio": 1.1625,
-              "points": 0,
+              "played": 5,
+              "won": 1,
+              "lost": 4,
+              "setsWon": 5,
+              "setsLost": 9,
+              "setRatio": 0.5556,
+              "pointsWon": 236,
+              "pointsLost": 249,
+              "pointRatio": 0.9478,
+              "points": 2,
               "isClub": false
             },
             {
               "rank": 5,
-              "team": "OK Nedelišće Elting",
-              "teamSourceId": 75,
-              "played": 1,
+              "team": "OK Kneginec",
+              "teamSourceId": 36,
+              "played": 4,
               "won": 0,
-              "lost": 1,
+              "lost": 4,
               "setsWon": 1,
-              "setsLost": 2,
-              "setRatio": 0.5,
-              "pointsWon": 59,
-              "pointsLost": 66,
-              "pointRatio": 0.8939,
+              "setsLost": 8,
+              "setRatio": 0.125,
+              "pointsWon": 179,
+              "pointsLost": 213,
+              "pointRatio": 0.8404,
               "points": 0,
               "isClub": false
             }
@@ -7766,6 +7766,48 @@
       "clubTeams": []
     },
     {
+      "id": "osvz-4514",
+      "site": "osvz",
+      "sourceId": 4514,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4514",
+      "competitionId": "osvz-152",
+      "group": null,
+      "round": 9,
+      "roundDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "number": 59,
+      "home": "OK Vinica",
+      "away": "ŽOK Ivanec 3",
+      "status": "played",
+      "result": {
+        "home": 0,
+        "away": 3
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 27
+        },
+        {
+          "home": 23,
+          "away": 25
+        },
+        {
+          "home": 12,
+          "away": 25
+        }
+      ],
+      "winner": "away",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
       "id": "osvz-4515",
       "site": "osvz",
       "sourceId": 4515,
@@ -8289,6 +8331,43 @@
       ]
     },
     {
+      "id": "osvz-5029",
+      "site": "osvz",
+      "sourceId": 5029,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=5029",
+      "competitionId": "osvz-155",
+      "group": "C",
+      "round": 1,
+      "roundDates": [
+        "2026-12-06"
+      ],
+      "number": 2,
+      "home": "OK Nedelišće Elting",
+      "away": "OK Kneginec",
+      "status": "played",
+      "result": {
+        "home": 2,
+        "away": 0
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 17
+        },
+        {
+          "home": 25,
+          "away": 22
+        }
+      ],
+      "winner": "home",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
       "id": "osvz-5031",
       "site": "osvz",
       "sourceId": 5031,
@@ -8306,6 +8385,43 @@
       "result": null,
       "sets": [],
       "winner": null,
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
+      "id": "osvz-5032",
+      "site": "osvz",
+      "sourceId": 5032,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=5032",
+      "competitionId": "osvz-155",
+      "group": "C",
+      "round": 2,
+      "roundDates": [
+        "2026-12-06"
+      ],
+      "number": 5,
+      "home": "OK Kneginec",
+      "away": "OK Vinica",
+      "status": "played",
+      "result": {
+        "home": 0,
+        "away": 2
+      },
+      "sets": [
+        {
+          "home": 21,
+          "away": 25
+        },
+        {
+          "home": 26,
+          "away": 28
+        }
+      ],
+      "winner": "away",
       "scheduledAt": null,
       "venue": null,
       "referees": [],
@@ -8339,6 +8455,47 @@
       "clubTeams": []
     },
     {
+      "id": "osvz-5036",
+      "site": "osvz",
+      "sourceId": 5036,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=5036",
+      "competitionId": "osvz-155",
+      "group": "C",
+      "round": 3,
+      "roundDates": [
+        "2026-12-06"
+      ],
+      "number": 9,
+      "home": "OK Bedex",
+      "away": "OK Kneginec",
+      "status": "played",
+      "result": {
+        "home": 2,
+        "away": 1
+      },
+      "sets": [
+        {
+          "home": 26,
+          "away": 24
+        },
+        {
+          "home": 19,
+          "away": 25
+        },
+        {
+          "home": 15,
+          "away": 9
+        }
+      ],
+      "winner": "home",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
       "id": "osvz-5037",
       "site": "osvz",
       "sourceId": 5037,
@@ -8356,6 +8513,47 @@
       "result": null,
       "sets": [],
       "winner": null,
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
+      "id": "osvz-5039",
+      "site": "osvz",
+      "sourceId": 5039,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=5039",
+      "competitionId": "osvz-155",
+      "group": "C",
+      "round": 4,
+      "roundDates": [
+        "2026-12-06"
+      ],
+      "number": 12,
+      "home": "OK Nedelišće Elting",
+      "away": "OK Vinica",
+      "status": "played",
+      "result": {
+        "home": 2,
+        "away": 1
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 21,
+          "away": 25
+        },
+        {
+          "home": 16,
+          "away": 14
+        }
+      ],
+      "winner": "home",
       "scheduledAt": null,
       "venue": null,
       "referees": [],
@@ -8389,24 +8587,40 @@
       "clubTeams": []
     },
     {
-      "id": "osvz-5029",
+      "id": "osvz-5041",
       "site": "osvz",
-      "sourceId": 5029,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=5029",
+      "sourceId": 5041,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=5041",
       "competitionId": "osvz-155",
       "group": "C",
-      "round": 1,
+      "round": 5,
       "roundDates": [
         "2026-12-06"
       ],
-      "number": 2,
-      "home": "OK Nedelišće Elting",
-      "away": "OK Kneginec",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-06T09:00",
+      "number": 14,
+      "home": "OK Bedex",
+      "away": "OK Nedelišće Elting",
+      "status": "played",
+      "result": {
+        "home": 1,
+        "away": 2
+      },
+      "sets": [
+        {
+          "home": 17,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 21
+        },
+        {
+          "home": 10,
+          "away": 15
+        }
+      ],
+      "winner": "away",
+      "scheduledAt": null,
       "venue": null,
       "referees": [],
       "durationMinutes": null,
@@ -8427,10 +8641,26 @@
       "number": 8,
       "home": "OK Vinica",
       "away": "OK Štrigova",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
+      "status": "played",
+      "result": {
+        "home": 1,
+        "away": 2
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 16
+        },
+        {
+          "home": 3,
+          "away": 25
+        },
+        {
+          "home": 8,
+          "away": 15
+        }
+      ],
+      "winner": "away",
       "scheduledAt": "2026-12-06T09:00",
       "venue": "Dvorana OŠ Gornji Kneginec",
       "referees": [
@@ -8442,31 +8672,6 @@
       "clubTeams": [
         "OK Štrigova"
       ]
-    },
-    {
-      "id": "osvz-5032",
-      "site": "osvz",
-      "sourceId": 5032,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=5032",
-      "competitionId": "osvz-155",
-      "group": "C",
-      "round": 2,
-      "roundDates": [
-        "2026-12-06"
-      ],
-      "number": 5,
-      "home": "OK Kneginec",
-      "away": "OK Vinica",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-06T10:00",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
     },
     {
       "id": "osvz-5038",
@@ -8482,10 +8687,22 @@
       "number": 11,
       "home": "OK Štrigova",
       "away": "OK Bedex",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
+      "status": "played",
+      "result": {
+        "home": 2,
+        "away": 0
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 14
+        },
+        {
+          "home": 25,
+          "away": 17
+        }
+      ],
+      "winner": "home",
       "scheduledAt": "2026-12-06T10:00",
       "venue": "Dvorana OŠ Gornji Kneginec",
       "referees": [
@@ -8497,107 +8714,6 @@
       "clubTeams": [
         "OK Štrigova"
       ]
-    },
-    {
-      "id": "osvz-4514",
-      "site": "osvz",
-      "sourceId": 4514,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4514",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 9,
-      "roundDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "number": 59,
-      "home": "OK Vinica",
-      "away": "ŽOK Ivanec 3",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-06T11:00",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
-      "id": "osvz-5036",
-      "site": "osvz",
-      "sourceId": 5036,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=5036",
-      "competitionId": "osvz-155",
-      "group": "C",
-      "round": 3,
-      "roundDates": [
-        "2026-12-06"
-      ],
-      "number": 9,
-      "home": "OK Bedex",
-      "away": "OK Kneginec",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-06T11:00",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
-      "id": "osvz-5039",
-      "site": "osvz",
-      "sourceId": 5039,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=5039",
-      "competitionId": "osvz-155",
-      "group": "C",
-      "round": 4,
-      "roundDates": [
-        "2026-12-06"
-      ],
-      "number": 12,
-      "home": "OK Nedelišće Elting",
-      "away": "OK Vinica",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-06T11:00",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
-      "id": "osvz-5041",
-      "site": "osvz",
-      "sourceId": 5041,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=5041",
-      "competitionId": "osvz-155",
-      "group": "C",
-      "round": 5,
-      "roundDates": [
-        "2026-12-06"
-      ],
-      "number": 14,
-      "home": "OK Bedex",
-      "away": "OK Nedelišće Elting",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-06T12:00",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
     },
     {
       "id": "osvz-5042",
@@ -8613,10 +8729,22 @@
       "number": 15,
       "home": "OK Kneginec",
       "away": "OK Štrigova",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
+      "status": "played",
+      "result": {
+        "home": 0,
+        "away": 2
+      },
+      "sets": [
+        {
+          "home": 23,
+          "away": 25
+        },
+        {
+          "home": 12,
+          "away": 25
+        }
+      ],
+      "winner": "away",
       "scheduledAt": "2026-12-06T12:00",
       "venue": "Dvorana OŠ Gornji Kneginec",
       "referees": [
