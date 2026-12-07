@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:04:45.216Z",
+  "generatedAt": "2026-12-07T16:39:03.146Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,7 +8,7 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "6. prosinca 2026., 20,12"
+      "lastChange": "7. prosinca 2026., 11,35"
     },
     {
       "id": "osmz",
@@ -8862,6 +8862,32 @@
       ]
     },
     {
+      "id": "osvz-4524",
+      "site": "osvz",
+      "sourceId": 4524,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4524",
+      "competitionId": "osvz-152",
+      "group": null,
+      "round": 10,
+      "roundDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "number": 69,
+      "home": "OK Cratis Varaždin 2",
+      "away": "OK Vinica",
+      "status": "scheduled",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": "2026-12-10T18:00",
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
       "id": "osmz-282",
       "site": "osmz",
       "sourceId": 282,
@@ -9114,7 +9140,7 @@
       "number": 67,
       "home": "OK Bedex 2",
       "away": "ŽOK Lepoglava",
-      "status": "tbd",
+      "status": "postponed",
       "result": null,
       "sets": [],
       "winner": null,
@@ -9122,7 +9148,7 @@
       "venue": null,
       "referees": [],
       "durationMinutes": null,
-      "note": null,
+      "note": "odgođeno",
       "clubTeams": []
     },
     {
@@ -9140,32 +9166,6 @@
       "number": 68,
       "home": "ŽOK Ivanec 3",
       "away": "ŽOK Toplice",
-      "status": "tbd",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": null,
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
-      "id": "osvz-4524",
-      "site": "osvz",
-      "sourceId": 4524,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4524",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 10,
-      "roundDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "number": 69,
-      "home": "OK Cratis Varaždin 2",
-      "away": "OK Vinica",
       "status": "tbd",
       "result": null,
       "sets": [],
