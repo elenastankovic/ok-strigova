@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:13:11.819Z",
+  "generatedAt": "2026-12-09T18:42:48.509Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -14,7 +14,7 @@
       "id": "osmz",
       "name": "Odbojkaški savez Međimurske županije",
       "baseUrl": "https://www.osmz.hr",
-      "lastChange": "8. prosinca 2026., 14,57"
+      "lastChange": "9. prosinca 2026., 11,20"
     }
   ],
   "competitions": [
@@ -9038,7 +9038,10 @@
       "winner": null,
       "scheduledAt": "2026-12-13T13:00",
       "venue": "OŠ Belica",
-      "referees": [],
+      "referees": [
+        "Laura Frančić",
+        "Anja Šmitran"
+      ],
       "durationMinutes": null,
       "note": null,
       "clubTeams": [
@@ -9066,7 +9069,10 @@
       "winner": null,
       "scheduledAt": "2026-12-13T13:00",
       "venue": "OŠ Štrigova",
-      "referees": [],
+      "referees": [
+        "Tomislava Pevec",
+        "Emili Puklavec"
+      ],
       "durationMinutes": null,
       "note": null,
       "clubTeams": [
