@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:42:48.509Z",
+  "generatedAt": "2026-12-11T04:08:08.301Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,7 +8,7 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "8. prosinca 2026., 21,13"
+      "lastChange": "10. prosinca 2026., 20,05"
     },
     {
       "id": "osmz",
@@ -80,6 +80,22 @@
             },
             {
               "rank": 4,
+              "team": "OK Cratis Varaždin 2",
+              "teamSourceId": 56,
+              "played": 9,
+              "won": 6,
+              "lost": 3,
+              "setsWon": 22,
+              "setsLost": 16,
+              "setRatio": 1.375,
+              "pointsWon": 825,
+              "pointsLost": 781,
+              "pointRatio": 1.0563,
+              "points": 16,
+              "isClub": false
+            },
+            {
+              "rank": 5,
               "team": "ŽOK Ivanec 3",
               "teamSourceId": 7,
               "played": 6,
@@ -95,7 +111,7 @@
               "isClub": false
             },
             {
-              "rank": 5,
+              "rank": 6,
               "team": "ŽOK Ludbreg",
               "teamSourceId": 92,
               "played": 7,
@@ -108,22 +124,6 @@
               "pointsLost": 530,
               "pointRatio": 1.1019,
               "points": 15,
-              "isClub": false
-            },
-            {
-              "rank": 6,
-              "team": "OK Cratis Varaždin 2",
-              "teamSourceId": 56,
-              "played": 8,
-              "won": 5,
-              "lost": 3,
-              "setsWon": 19,
-              "setsLost": 16,
-              "setRatio": 1.1875,
-              "pointsWon": 748,
-              "pointsLost": 721,
-              "pointRatio": 1.0374,
-              "points": 13,
               "isClub": false
             },
             {
@@ -194,15 +194,15 @@
               "rank": 11,
               "team": "OK Vinica",
               "teamSourceId": 93,
-              "played": 9,
+              "played": 10,
               "won": 3,
-              "lost": 6,
+              "lost": 7,
               "setsWon": 15,
-              "setsLost": 21,
-              "setRatio": 0.7143,
-              "pointsWon": 775,
-              "pointsLost": 732,
-              "pointRatio": 1.0587,
+              "setsLost": 24,
+              "setRatio": 0.625,
+              "pointsWon": 835,
+              "pointsLost": 809,
+              "pointRatio": 1.0321,
               "points": 10,
               "isClub": false
             },
@@ -8834,32 +8834,6 @@
       ]
     },
     {
-      "id": "osvz-4524",
-      "site": "osvz",
-      "sourceId": 4524,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4524",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 10,
-      "roundDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "number": 69,
-      "home": "OK Cratis Varaždin 2",
-      "away": "OK Vinica",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-10T18:00",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
       "id": "osmz-283",
       "site": "osmz",
       "sourceId": 283,
@@ -8963,6 +8937,48 @@
       "referees": [],
       "durationMinutes": null,
       "note": "odgođeno",
+      "clubTeams": []
+    },
+    {
+      "id": "osvz-4524",
+      "site": "osvz",
+      "sourceId": 4524,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4524",
+      "competitionId": "osvz-152",
+      "group": null,
+      "round": 10,
+      "roundDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "number": 69,
+      "home": "OK Cratis Varaždin 2",
+      "away": "OK Vinica",
+      "status": "played",
+      "result": {
+        "home": 3,
+        "away": 0
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 12
+        },
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 27,
+          "away": 25
+        }
+      ],
+      "winner": "home",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
       "clubTeams": []
     },
     {
@@ -9100,7 +9116,10 @@
       "winner": null,
       "scheduledAt": "2026-12-13T15:30",
       "venue": "Dvorana OŠ Štrigova",
-      "referees": [],
+      "referees": [
+        "Tomislava Pevec",
+        "Emili Puklavec"
+      ],
       "durationMinutes": null,
       "note": null,
       "clubTeams": [
