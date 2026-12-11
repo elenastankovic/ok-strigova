@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:08:08.301Z",
+  "generatedAt": "2026-12-11T21:42:23.913Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -14,7 +14,7 @@
       "id": "osmz",
       "name": "Odbojkaški savez Međimurske županije",
       "baseUrl": "https://www.osmz.hr",
-      "lastChange": "9. prosinca 2026., 11,20"
+      "lastChange": "11. prosinca 2026., 15,28"
     }
   ],
   "competitions": [
@@ -798,16 +798,16 @@
               "rank": 1,
               "team": "ŽOK Kaštel 3",
               "teamSourceId": 5,
-              "played": 8,
-              "won": 8,
+              "played": 9,
+              "won": 9,
               "lost": 0,
-              "setsWon": 24,
+              "setsWon": 27,
               "setsLost": 0,
               "setRatio": null,
-              "pointsWon": 602,
-              "pointsLost": 281,
-              "pointRatio": 2.1423,
-              "points": 24,
+              "pointsWon": 677,
+              "pointsLost": 324,
+              "pointRatio": 2.0895,
+              "points": 27,
               "isClub": false
             },
             {
@@ -862,15 +862,15 @@
               "rank": 5,
               "team": "ŽOK Kaštel 5",
               "teamSourceId": 7,
-              "played": 7,
+              "played": 8,
               "won": 5,
-              "lost": 2,
+              "lost": 3,
               "setsWon": 19,
-              "setsLost": 10,
-              "setRatio": 1.9,
-              "pointsWon": 643,
-              "pointsLost": 532,
-              "pointRatio": 1.2086,
+              "setsLost": 13,
+              "setRatio": 1.4615,
+              "pointsWon": 686,
+              "pointsLost": 607,
+              "pointRatio": 1.1301,
               "points": 15,
               "isClub": false
             },
@@ -8834,32 +8834,6 @@
       ]
     },
     {
-      "id": "osmz-283",
-      "site": "osmz",
-      "sourceId": 283,
-      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=283",
-      "competitionId": "osmz-22",
-      "group": null,
-      "round": 10,
-      "roundDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "number": 56,
-      "home": "ŽOK Kaštel 3",
-      "away": "ŽOK Kaštel 5",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-10T20:30",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
       "id": "osmz-282",
       "site": "osmz",
       "sourceId": 282,
@@ -8886,6 +8860,48 @@
       "clubTeams": [
         "OK Štrigova 3"
       ]
+    },
+    {
+      "id": "osmz-283",
+      "site": "osmz",
+      "sourceId": 283,
+      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=283",
+      "competitionId": "osmz-22",
+      "group": null,
+      "round": 10,
+      "roundDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "number": 56,
+      "home": "ŽOK Kaštel 3",
+      "away": "ŽOK Kaštel 5",
+      "status": "played",
+      "result": {
+        "home": 3,
+        "away": 0
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 17
+        },
+        {
+          "home": 25,
+          "away": 13
+        },
+        {
+          "home": 25,
+          "away": 13
+        }
+      ],
+      "winner": "home",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
     },
     {
       "id": "osvz-4519",
