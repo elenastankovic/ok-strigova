@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:42:23.913Z",
+  "generatedAt": "2026-12-13T09:01:21.478Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,7 +8,7 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "10. prosinca 2026., 20,05"
+      "lastChange": "13. prosinca 2026., 9,41"
     },
     {
       "id": "osmz",
@@ -32,6 +32,38 @@
           "standings": [
             {
               "rank": 1,
+              "team": "ŽOK Ivanec 3",
+              "teamSourceId": 7,
+              "played": 7,
+              "won": 6,
+              "lost": 1,
+              "setsWon": 18,
+              "setsLost": 7,
+              "setRatio": 2.5714,
+              "pointsWon": 589,
+              "pointsLost": 496,
+              "pointRatio": 1.1875,
+              "points": 18,
+              "isClub": false
+            },
+            {
+              "rank": 2,
+              "team": "OK Nedelišće Elting 2",
+              "teamSourceId": 6,
+              "played": 10,
+              "won": 6,
+              "lost": 4,
+              "setsWon": 23,
+              "setsLost": 16,
+              "setRatio": 1.4375,
+              "pointsWon": 802,
+              "pointsLost": 785,
+              "pointRatio": 1.0217,
+              "points": 18,
+              "isClub": false
+            },
+            {
+              "rank": 3,
               "team": "ŽOK Ivanec 2",
               "teamSourceId": 87,
               "played": 8,
@@ -47,7 +79,7 @@
               "isClub": false
             },
             {
-              "rank": 2,
+              "rank": 4,
               "team": "ŽOK Kaštel 2",
               "teamSourceId": 11,
               "played": 8,
@@ -63,23 +95,7 @@
               "isClub": false
             },
             {
-              "rank": 3,
-              "team": "OK Nedelišće Elting 2",
-              "teamSourceId": 6,
-              "played": 9,
-              "won": 5,
-              "lost": 4,
-              "setsWon": 20,
-              "setsLost": 14,
-              "setRatio": 1.4286,
-              "pointsWon": 706,
-              "pointsLost": 685,
-              "pointRatio": 1.0307,
-              "points": 16,
-              "isClub": false
-            },
-            {
-              "rank": 4,
+              "rank": 5,
               "team": "OK Cratis Varaždin 2",
               "teamSourceId": 56,
               "played": 9,
@@ -92,22 +108,6 @@
               "pointsLost": 781,
               "pointRatio": 1.0563,
               "points": 16,
-              "isClub": false
-            },
-            {
-              "rank": 5,
-              "team": "ŽOK Ivanec 3",
-              "teamSourceId": 7,
-              "played": 6,
-              "won": 5,
-              "lost": 1,
-              "setsWon": 15,
-              "setsLost": 6,
-              "setRatio": 2.5,
-              "pointsWon": 501,
-              "pointsLost": 418,
-              "pointRatio": 1.1986,
-              "points": 15,
               "isClub": false
             },
             {
@@ -160,33 +160,33 @@
             },
             {
               "rank": 9,
-              "team": "ŽOK Toplice",
-              "teamSourceId": 95,
-              "played": 7,
-              "won": 3,
-              "lost": 4,
-              "setsWon": 13,
-              "setsLost": 15,
-              "setRatio": 0.8667,
-              "pointsWon": 602,
-              "pointsLost": 596,
-              "pointRatio": 1.0101,
-              "points": 10,
+              "team": "OK Cratis Varaždin 3",
+              "teamSourceId": 1,
+              "played": 9,
+              "won": 4,
+              "lost": 5,
+              "setsWon": 17,
+              "setsLost": 22,
+              "setRatio": 0.7727,
+              "pointsWon": 788,
+              "pointsLost": 815,
+              "pointRatio": 0.9669,
+              "points": 11,
               "isClub": false
             },
             {
               "rank": 10,
-              "team": "OK Cratis Varaždin 3",
-              "teamSourceId": 1,
+              "team": "ŽOK Toplice",
+              "teamSourceId": 95,
               "played": 8,
-              "won": 4,
-              "lost": 4,
-              "setsWon": 15,
-              "setsLost": 19,
-              "setRatio": 0.7895,
-              "pointsWon": 688,
-              "pointsLost": 719,
-              "pointRatio": 0.9569,
+              "won": 3,
+              "lost": 5,
+              "setsWon": 14,
+              "setsLost": 18,
+              "setRatio": 0.7778,
+              "pointsWon": 680,
+              "pointsLost": 684,
+              "pointRatio": 0.9942,
               "points": 10,
               "isClub": false
             },
@@ -8930,6 +8930,56 @@
       "clubTeams": []
     },
     {
+      "id": "osvz-4520",
+      "site": "osvz",
+      "sourceId": 4520,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4520",
+      "competitionId": "osvz-152",
+      "group": null,
+      "round": 10,
+      "roundDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "number": 65,
+      "home": "OK Nedelišće Elting 2",
+      "away": "OK Cratis Varaždin 3",
+      "status": "played",
+      "result": {
+        "home": 3,
+        "away": 2
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 20
+        },
+        {
+          "home": 14,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 15
+        },
+        {
+          "home": 15,
+          "away": 25
+        },
+        {
+          "home": 17,
+          "away": 15
+        }
+      ],
+      "winner": "home",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
       "id": "osvz-4522",
       "site": "osvz",
       "sourceId": 4522,
@@ -8953,6 +9003,52 @@
       "referees": [],
       "durationMinutes": null,
       "note": "odgođeno",
+      "clubTeams": []
+    },
+    {
+      "id": "osvz-4523",
+      "site": "osvz",
+      "sourceId": 4523,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4523",
+      "competitionId": "osvz-152",
+      "group": null,
+      "round": 10,
+      "roundDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "number": 68,
+      "home": "ŽOK Ivanec 3",
+      "away": "ŽOK Toplice",
+      "status": "played",
+      "result": {
+        "home": 3,
+        "away": 1
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 25,
+          "away": 18
+        },
+        {
+          "home": 13,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 16
+        }
+      ],
+      "winner": "home",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
       "clubTeams": []
     },
     {
@@ -8991,58 +9087,6 @@
       ],
       "winner": "home",
       "scheduledAt": null,
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
-      "id": "osvz-4520",
-      "site": "osvz",
-      "sourceId": 4520,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4520",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 10,
-      "roundDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "number": 65,
-      "home": "OK Nedelišće Elting 2",
-      "away": "OK Cratis Varaždin 3",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-12T10:30",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
-      "id": "osvz-4523",
-      "site": "osvz",
-      "sourceId": 4523,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4523",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 10,
-      "roundDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "number": 68,
-      "home": "ŽOK Ivanec 3",
-      "away": "ŽOK Toplice",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-12T18:30",
       "venue": null,
       "referees": [],
       "durationMinutes": null,
