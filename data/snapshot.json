@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:58:13.173Z",
+  "generatedAt": "2026-12-16T00:57:14.339Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -14,7 +14,7 @@
       "id": "osmz",
       "name": "Odbojkaški savez Međimurske županije",
       "baseUrl": "https://www.osmz.hr",
-      "lastChange": "14. prosinca 2026., 9,32"
+      "lastChange": "15. prosinca 2026., 14,01"
     }
   ],
   "competitions": [
@@ -9449,60 +9449,6 @@
       "clubTeams": []
     },
     {
-      "id": "osmz-289",
-      "site": "osmz",
-      "sourceId": 289,
-      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=289",
-      "competitionId": "osmz-22",
-      "group": null,
-      "round": 11,
-      "roundDates": [
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "number": 62,
-      "home": "OK Totovec 2",
-      "away": "OK Štrigova 2",
-      "status": "tbd",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": null,
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": [
-        "OK Štrigova 2"
-      ]
-    },
-    {
-      "id": "osmz-290",
-      "site": "osmz",
-      "sourceId": 290,
-      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=290",
-      "competitionId": "osmz-22",
-      "group": null,
-      "round": 11,
-      "roundDates": [
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "number": 63,
-      "home": "OK Plavi 4",
-      "away": "ŽOK Kaštel 4",
-      "status": "tbd",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": null,
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
       "id": "osmz-291",
       "site": "osmz",
       "sourceId": 291,
@@ -9537,32 +9483,6 @@
         }
       ],
       "winner": "home",
-      "scheduledAt": null,
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
-      "id": "osmz-292",
-      "site": "osmz",
-      "sourceId": 292,
-      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=292",
-      "competitionId": "osmz-22",
-      "group": null,
-      "round": 11,
-      "roundDates": [
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "number": 65,
-      "home": "ŽOK Kaštel 5",
-      "away": "OK Plavi 3",
-      "status": "tbd",
-      "result": null,
-      "sets": [],
-      "winner": null,
       "scheduledAt": null,
       "venue": null,
       "referees": [],
@@ -9677,6 +9597,60 @@
       "clubTeams": []
     },
     {
+      "id": "osmz-292",
+      "site": "osmz",
+      "sourceId": 292,
+      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=292",
+      "competitionId": "osmz-22",
+      "group": null,
+      "round": 11,
+      "roundDates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "number": 65,
+      "home": "ŽOK Kaštel 5",
+      "away": "OK Plavi 3",
+      "status": "scheduled",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": "2026-12-19T10:00",
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
+      "id": "osmz-289",
+      "site": "osmz",
+      "sourceId": 289,
+      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=289",
+      "competitionId": "osmz-22",
+      "group": null,
+      "round": 11,
+      "roundDates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "number": 62,
+      "home": "OK Totovec 2",
+      "away": "OK Štrigova 2",
+      "status": "scheduled",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": "2026-12-19T12:30",
+      "venue": "OŠ Orehovica",
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": [
+        "OK Štrigova 2"
+      ]
+    },
+    {
       "id": "osvz-4528",
       "site": "osvz",
       "sourceId": 4528,
@@ -9755,6 +9729,32 @@
       "clubTeams": [
         "OK Štrigova"
       ]
+    },
+    {
+      "id": "osmz-290",
+      "site": "osmz",
+      "sourceId": 290,
+      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=290",
+      "competitionId": "osmz-22",
+      "group": null,
+      "round": 11,
+      "roundDates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "number": 63,
+      "home": "OK Plavi 4",
+      "away": "ŽOK Kaštel 4",
+      "status": "scheduled",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": "2026-12-19T20:00",
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
     },
     {
       "id": "osvz-4530",
