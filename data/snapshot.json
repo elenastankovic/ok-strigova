@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:28:47.681Z",
+  "generatedAt": "2026-12-18T20:57:28.802Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,7 +8,7 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "14. prosinca 2026., 22,37"
+      "lastChange": "18. prosinca 2026., 20,53"
     },
     {
       "id": "osmz",
@@ -9517,6 +9517,37 @@
       "clubTeams": []
     },
     {
+      "id": "osvz-4527",
+      "site": "osvz",
+      "sourceId": 4527,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4527",
+      "competitionId": "osvz-152",
+      "group": null,
+      "round": 11,
+      "roundDates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "number": 72,
+      "home": "OK Vinica",
+      "away": "OK Štrigova",
+      "status": "postponed",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": null,
+      "venue": "Dvorana OŠ Cestica",
+      "referees": [
+        "Matija Balaić",
+        "Paola Ribić"
+      ],
+      "durationMinutes": null,
+      "note": "odgođeno",
+      "clubTeams": [
+        "OK Štrigova"
+      ]
+    },
+    {
       "id": "osvz-4529",
       "site": "osvz",
       "sourceId": 4529,
@@ -9707,37 +9738,6 @@
       "durationMinutes": null,
       "note": null,
       "clubTeams": []
-    },
-    {
-      "id": "osvz-4527",
-      "site": "osvz",
-      "sourceId": 4527,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4527",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 11,
-      "roundDates": [
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "number": 72,
-      "home": "OK Vinica",
-      "away": "OK Štrigova",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-19T19:00",
-      "venue": "Dvorana OŠ Cestica",
-      "referees": [
-        "Matija Balaić",
-        "Paola Ribić"
-      ],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": [
-        "OK Štrigova"
-      ]
     },
     {
       "id": "osmz-290",
