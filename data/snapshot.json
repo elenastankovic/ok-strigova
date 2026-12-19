@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:41:13.753Z",
+  "generatedAt": "2026-12-19T20:03:18.763Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,7 +8,7 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "19. prosinca 2026., 15,51"
+      "lastChange": "19. prosinca 2026., 17,58"
     },
     {
       "id": "osmz",
@@ -9616,6 +9616,32 @@
       "clubTeams": []
     },
     {
+      "id": "osvz-4530",
+      "site": "osvz",
+      "sourceId": 4530,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4530",
+      "competitionId": "osvz-152",
+      "group": null,
+      "round": 11,
+      "roundDates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "number": 75,
+      "home": "ŽOK Ivanec 2",
+      "away": "OK Bedex 2",
+      "status": "postponed",
+      "result": null,
+      "sets": [],
+      "winner": null,
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": "odgođeno",
+      "clubTeams": []
+    },
+    {
       "id": "osvz-4531",
       "site": "osvz",
       "sourceId": 4531,
@@ -9775,32 +9801,6 @@
       "sets": [],
       "winner": null,
       "scheduledAt": "2026-12-19T20:00",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
-      "id": "osvz-4530",
-      "site": "osvz",
-      "sourceId": 4530,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4530",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 11,
-      "roundDates": [
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "number": 75,
-      "home": "ŽOK Ivanec 2",
-      "away": "OK Bedex 2",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-20T17:00",
       "venue": null,
       "referees": [],
       "durationMinutes": null,
