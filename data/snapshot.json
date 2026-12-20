@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:03:18.763Z",
+  "generatedAt": "2026-12-20T10:35:18.534Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,13 +8,13 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "19. prosinca 2026., 17,58"
+      "lastChange": "19. prosinca 2026., 21,11"
     },
     {
       "id": "osmz",
       "name": "Odbojkaški savez Međimurske županije",
       "baseUrl": "https://www.osmz.hr",
-      "lastChange": "16. prosinca 2026., 21,16"
+      "lastChange": "19. prosinca 2026., 21,10"
     }
   ],
   "competitions": [
@@ -82,15 +82,15 @@
               "rank": 4,
               "team": "OK Nedelišće Elting 2",
               "teamSourceId": 6,
-              "played": 10,
+              "played": 11,
               "won": 6,
-              "lost": 4,
+              "lost": 5,
               "setsWon": 23,
-              "setsLost": 16,
-              "setRatio": 1.4375,
-              "pointsWon": 802,
-              "pointsLost": 785,
-              "pointRatio": 1.0217,
+              "setsLost": 19,
+              "setRatio": 1.2105,
+              "pointsWon": 855,
+              "pointsLost": 863,
+              "pointRatio": 0.9907,
               "points": 18,
               "isClub": false
             },
@@ -128,6 +128,22 @@
             },
             {
               "rank": 7,
+              "team": "OK Plavi 2",
+              "teamSourceId": 17,
+              "played": 9,
+              "won": 5,
+              "lost": 4,
+              "setsWon": 21,
+              "setsLost": 17,
+              "setRatio": 1.2353,
+              "pointsWon": 804,
+              "pointsLost": 816,
+              "pointRatio": 0.9853,
+              "points": 15,
+              "isClub": false
+            },
+            {
+              "rank": 8,
               "team": "OK Štrigova",
               "teamSourceId": 94,
               "played": 8,
@@ -141,22 +157,6 @@
               "pointRatio": 1.0776,
               "points": 14,
               "isClub": true
-            },
-            {
-              "rank": 8,
-              "team": "OK Plavi 2",
-              "teamSourceId": 17,
-              "played": 8,
-              "won": 4,
-              "lost": 4,
-              "setsWon": 18,
-              "setsLost": 17,
-              "setRatio": 1.0588,
-              "pointsWon": 726,
-              "pointsLost": 763,
-              "pointRatio": 0.9515,
-              "points": 12,
-              "isClub": false
             },
             {
               "rank": 9,
@@ -798,96 +798,96 @@
               "rank": 1,
               "team": "ŽOK Kaštel 3",
               "teamSourceId": 5,
-              "played": 9,
-              "won": 9,
+              "played": 10,
+              "won": 10,
               "lost": 0,
-              "setsWon": 27,
+              "setsWon": 30,
               "setsLost": 0,
               "setRatio": null,
-              "pointsWon": 677,
-              "pointsLost": 324,
-              "pointRatio": 2.0895,
-              "points": 27,
+              "pointsWon": 752,
+              "pointsLost": 343,
+              "pointRatio": 2.1924,
+              "points": 30,
               "isClub": false
             },
             {
               "rank": 2,
               "team": "OK Plavi 3",
               "teamSourceId": 8,
-              "played": 9,
-              "won": 8,
+              "played": 10,
+              "won": 9,
               "lost": 1,
-              "setsWon": 24,
+              "setsWon": 27,
               "setsLost": 3,
-              "setRatio": 8,
-              "pointsWon": 653,
-              "pointsLost": 332,
-              "pointRatio": 1.9669,
-              "points": 24,
+              "setRatio": 9,
+              "pointsWon": 728,
+              "pointsLost": 383,
+              "pointRatio": 1.9008,
+              "points": 27,
               "isClub": false
             },
             {
               "rank": 3,
               "team": "OK Totovec 2",
               "teamSourceId": 12,
-              "played": 9,
+              "played": 10,
               "won": 6,
-              "lost": 3,
-              "setsWon": 20,
-              "setsLost": 12,
-              "setRatio": 1.6667,
-              "pointsWon": 669,
-              "pointsLost": 615,
-              "pointRatio": 1.0878,
-              "points": 19,
+              "lost": 4,
+              "setsWon": 22,
+              "setsLost": 15,
+              "setRatio": 1.4667,
+              "pointsWon": 770,
+              "pointsLost": 719,
+              "pointRatio": 1.0709,
+              "points": 20,
               "isClub": false
             },
             {
               "rank": 4,
-              "team": "ŽOK Kaštel 5",
-              "teamSourceId": 7,
-              "played": 9,
+              "team": "OK Štrigova 2",
+              "teamSourceId": 10,
+              "played": 10,
               "won": 6,
-              "lost": 3,
+              "lost": 4,
               "setsWon": 22,
-              "setsLost": 13,
-              "setRatio": 1.6923,
-              "pointsWon": 761,
-              "pointsLost": 647,
-              "pointRatio": 1.1762,
-              "points": 18,
-              "isClub": false
+              "setsLost": 16,
+              "setRatio": 1.375,
+              "pointsWon": 768,
+              "pointsLost": 779,
+              "pointRatio": 0.9859,
+              "points": 19,
+              "isClub": true
             },
             {
               "rank": 5,
-              "team": "OK Štrigova 2",
-              "teamSourceId": 10,
-              "played": 9,
-              "won": 5,
+              "team": "ŽOK Kaštel 5",
+              "teamSourceId": 7,
+              "played": 10,
+              "won": 6,
               "lost": 4,
-              "setsWon": 19,
-              "setsLost": 14,
-              "setRatio": 1.3571,
-              "pointsWon": 664,
-              "pointsLost": 678,
-              "pointRatio": 0.9794,
-              "points": 17,
-              "isClub": true
+              "setsWon": 22,
+              "setsLost": 16,
+              "setRatio": 1.375,
+              "pointsWon": 812,
+              "pointsLost": 722,
+              "pointRatio": 1.1247,
+              "points": 18,
+              "isClub": false
             },
             {
               "rank": 6,
               "team": "OK Plavi 4",
               "teamSourceId": 50,
-              "played": 9,
-              "won": 5,
+              "played": 10,
+              "won": 6,
               "lost": 4,
-              "setsWon": 16,
+              "setsWon": 19,
               "setsLost": 17,
-              "setRatio": 0.9412,
-              "pointsWon": 672,
-              "pointsLost": 681,
-              "pointRatio": 0.9868,
-              "points": 13,
+              "setRatio": 1.1176,
+              "pointsWon": 747,
+              "pointsLost": 716,
+              "pointRatio": 1.0433,
+              "points": 16,
               "isClub": false
             },
             {
@@ -926,15 +926,15 @@
               "rank": 9,
               "team": "ŽOK Kaštel 4",
               "teamSourceId": 6,
-              "played": 9,
+              "played": 10,
               "won": 3,
-              "lost": 6,
+              "lost": 7,
               "setsWon": 12,
-              "setsLost": 20,
-              "setRatio": 0.6,
-              "pointsWon": 595,
-              "pointsLost": 681,
-              "pointRatio": 0.8737,
+              "setsLost": 23,
+              "setRatio": 0.5217,
+              "pointsWon": 630,
+              "pointsLost": 756,
+              "pointRatio": 0.8333,
               "points": 9,
               "isClub": false
             },
@@ -942,15 +942,15 @@
               "rank": 10,
               "team": "OK Štrigova 3",
               "teamSourceId": 51,
-              "played": 9,
+              "played": 10,
               "won": 1,
-              "lost": 8,
+              "lost": 9,
               "setsWon": 3,
-              "setsLost": 25,
-              "setRatio": 0.12,
-              "pointsWon": 419,
-              "pointsLost": 663,
-              "pointRatio": 0.632,
+              "setsLost": 28,
+              "setRatio": 0.1071,
+              "pointsWon": 438,
+              "pointsLost": 738,
+              "pointRatio": 0.5935,
               "points": 3,
               "isClub": true
             },
@@ -9449,6 +9449,48 @@
       "clubTeams": []
     },
     {
+      "id": "osmz-290",
+      "site": "osmz",
+      "sourceId": 290,
+      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=290",
+      "competitionId": "osmz-22",
+      "group": null,
+      "round": 11,
+      "roundDates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "number": 63,
+      "home": "OK Plavi 4",
+      "away": "ŽOK Kaštel 4",
+      "status": "played",
+      "result": {
+        "home": 3,
+        "away": 0
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 13
+        },
+        {
+          "home": 25,
+          "away": 13
+        },
+        {
+          "home": 25,
+          "away": 9
+        }
+      ],
+      "winner": "home",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
       "id": "osmz-291",
       "site": "osmz",
       "sourceId": 291,
@@ -9483,6 +9525,48 @@
         }
       ],
       "winner": "home",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
+      "id": "osmz-292",
+      "site": "osmz",
+      "sourceId": 292,
+      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=292",
+      "competitionId": "osmz-22",
+      "group": null,
+      "round": 11,
+      "roundDates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "number": 65,
+      "home": "ŽOK Kaštel 5",
+      "away": "OK Plavi 3",
+      "status": "played",
+      "result": {
+        "home": 0,
+        "away": 3
+      },
+      "sets": [
+        {
+          "home": 17,
+          "away": 25
+        },
+        {
+          "home": 15,
+          "away": 25
+        },
+        {
+          "home": 19,
+          "away": 25
+        }
+      ],
+      "winner": "away",
       "scheduledAt": null,
       "venue": null,
       "referees": [],
@@ -9668,25 +9752,41 @@
       "clubTeams": []
     },
     {
-      "id": "osmz-292",
-      "site": "osmz",
-      "sourceId": 292,
-      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=292",
-      "competitionId": "osmz-22",
+      "id": "osvz-4532",
+      "site": "osvz",
+      "sourceId": 4532,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4532",
+      "competitionId": "osvz-152",
       "group": null,
       "round": 11,
       "roundDates": [
         "2026-12-19",
         "2026-12-20"
       ],
-      "number": 65,
-      "home": "ŽOK Kaštel 5",
-      "away": "OK Plavi 3",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-19T10:00",
+      "number": 77,
+      "home": "OK Plavi 2",
+      "away": "OK Nedelišće Elting 2",
+      "status": "played",
+      "result": {
+        "home": 3,
+        "away": 0
+      },
+      "sets": [
+        {
+          "home": 25,
+          "away": 10
+        },
+        {
+          "home": 28,
+          "away": 26
+        },
+        {
+          "home": 25,
+          "away": 17
+        }
+      ],
+      "winner": "home",
+      "scheduledAt": null,
       "venue": null,
       "referees": [],
       "durationMinutes": null,
@@ -9708,17 +9808,41 @@
       "number": 62,
       "home": "OK Totovec 2",
       "away": "OK Štrigova 2",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
+      "status": "played",
+      "result": {
+        "home": 2,
+        "away": 3
+      },
+      "sets": [
+        {
+          "home": 26,
+          "away": 24
+        },
+        {
+          "home": 24,
+          "away": 26
+        },
+        {
+          "home": 12,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 13
+        },
+        {
+          "home": 14,
+          "away": 16
+        }
+      ],
+      "winner": "away",
       "scheduledAt": "2026-12-19T12:30",
       "venue": "OŠ Orehovica",
       "referees": [
         "Miroslav Vabec",
         "Neo Loparić"
       ],
-      "durationMinutes": null,
+      "durationMinutes": 117,
       "note": null,
       "clubTeams": [
         "OK Štrigova 2"
@@ -9739,73 +9863,37 @@
       "number": 66,
       "home": "OK Štrigova 3",
       "away": "ŽOK Kaštel 3",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
+      "status": "played",
+      "result": {
+        "home": 0,
+        "away": 3
+      },
+      "sets": [
+        {
+          "home": 12,
+          "away": 25
+        },
+        {
+          "home": 2,
+          "away": 25
+        },
+        {
+          "home": 5,
+          "away": 25
+        }
+      ],
+      "winner": "away",
       "scheduledAt": "2026-12-19T14:00",
       "venue": "OŠ Štrigova",
       "referees": [
         "Anja Šmitran",
         "Emili Puklavec"
       ],
-      "durationMinutes": null,
+      "durationMinutes": 46,
       "note": null,
       "clubTeams": [
         "OK Štrigova 3"
       ]
-    },
-    {
-      "id": "osvz-4532",
-      "site": "osvz",
-      "sourceId": 4532,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4532",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 11,
-      "roundDates": [
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "number": 77,
-      "home": "OK Plavi 2",
-      "away": "OK Nedelišće Elting 2",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-19T17:45",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
-    },
-    {
-      "id": "osmz-290",
-      "site": "osmz",
-      "sourceId": 290,
-      "url": "https://www.osmz.hr/index.php?rubrika=utakmica&obrazac=1&id=290",
-      "competitionId": "osmz-22",
-      "group": null,
-      "round": 11,
-      "roundDates": [
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "number": 63,
-      "home": "OK Plavi 4",
-      "away": "ŽOK Kaštel 4",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-19T20:00",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
     },
     {
       "id": "osvz-5073",
