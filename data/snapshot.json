@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:49:39.357Z",
+  "generatedAt": "2026-12-24T12:08:21.831Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -713,22 +713,6 @@
           "standings": [
             {
               "rank": 1,
-              "team": "ŽOK Lepoglava",
-              "teamSourceId": 53,
-              "played": 0,
-              "won": 0,
-              "lost": 0,
-              "setsWon": 0,
-              "setsLost": 0,
-              "setRatio": null,
-              "pointsWon": 0,
-              "pointsLost": 0,
-              "pointRatio": null,
-              "points": 0,
-              "isClub": false
-            },
-            {
-              "rank": 2,
               "team": "OK Beretinec",
               "teamSourceId": 114,
               "played": 0,
@@ -744,7 +728,7 @@
               "isClub": false
             },
             {
-              "rank": 3,
+              "rank": 2,
               "team": "OK Totovec",
               "teamSourceId": 35,
               "played": 0,
@@ -760,9 +744,25 @@
               "isClub": false
             },
             {
-              "rank": 4,
+              "rank": 3,
               "team": "OK Čakovec",
               "teamSourceId": 112,
+              "played": 0,
+              "won": 0,
+              "lost": 0,
+              "setsWon": 0,
+              "setsLost": 0,
+              "setRatio": null,
+              "pointsWon": 0,
+              "pointsLost": 0,
+              "pointRatio": null,
+              "points": 0,
+              "isClub": false
+            },
+            {
+              "rank": 4,
+              "team": "ŽOK Lepoglava",
+              "teamSourceId": 53,
               "played": 0,
               "won": 0,
               "lost": 0,
