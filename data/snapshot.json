@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:34:55.205Z",
+  "generatedAt": "2026-12-30T22:42:01.685Z",
   "club": {
     "name": "OK Štrigova"
   },
@@ -8,7 +8,7 @@
       "id": "osvz",
       "name": "Odbojkaški savez Varaždinske županije",
       "baseUrl": "https://osvz.hr",
-      "lastChange": "29. prosinca 2026., 16,48"
+      "lastChange": "30. prosinca 2026., 14,33"
     },
     {
       "id": "osmz",
@@ -210,31 +210,31 @@
               "rank": 12,
               "team": "ŽOK Lepoglava",
               "teamSourceId": 21,
-              "played": 8,
-              "won": 1,
+              "played": 9,
+              "won": 2,
               "lost": 7,
-              "setsWon": 7,
+              "setsWon": 10,
               "setsLost": 21,
-              "setRatio": 0.3333,
-              "pointsWon": 525,
-              "pointsLost": 650,
-              "pointRatio": 0.8077,
-              "points": 4,
+              "setRatio": 0.4762,
+              "pointsWon": 600,
+              "pointsLost": 699,
+              "pointRatio": 0.8584,
+              "points": 7,
               "isClub": false
             },
             {
               "rank": 13,
               "team": "OK Bedex 2",
               "teamSourceId": 23,
-              "played": 7,
+              "played": 8,
               "won": 0,
-              "lost": 7,
+              "lost": 8,
               "setsWon": 1,
-              "setsLost": 21,
-              "setRatio": 0.0476,
-              "pointsWon": 294,
-              "pointsLost": 548,
-              "pointRatio": 0.5365,
+              "setsLost": 24,
+              "setRatio": 0.0417,
+              "pointsWon": 343,
+              "pointsLost": 623,
+              "pointRatio": 0.5506,
               "points": 0,
               "isClub": false
             }
@@ -9152,6 +9152,48 @@
       "clubTeams": []
     },
     {
+      "id": "osvz-4522",
+      "site": "osvz",
+      "sourceId": 4522,
+      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4522",
+      "competitionId": "osvz-152",
+      "group": null,
+      "round": 10,
+      "roundDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "number": 67,
+      "home": "OK Bedex 2",
+      "away": "ŽOK Lepoglava",
+      "status": "played",
+      "result": {
+        "home": 0,
+        "away": 3
+      },
+      "sets": [
+        {
+          "home": 16,
+          "away": 25
+        },
+        {
+          "home": 17,
+          "away": 25
+        },
+        {
+          "home": 16,
+          "away": 25
+        }
+      ],
+      "winner": "away",
+      "scheduledAt": null,
+      "venue": null,
+      "referees": [],
+      "durationMinutes": null,
+      "note": null,
+      "clubTeams": []
+    },
+    {
       "id": "osvz-4523",
       "site": "osvz",
       "sourceId": 4523,
@@ -9868,32 +9910,6 @@
       "clubTeams": [
         "OK Štrigova 3"
       ]
-    },
-    {
-      "id": "osvz-4522",
-      "site": "osvz",
-      "sourceId": 4522,
-      "url": "https://osvz.hr/index.php?rubrika=utakmica&obrazac=1&id=4522",
-      "competitionId": "osvz-152",
-      "group": null,
-      "round": 10,
-      "roundDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "number": 67,
-      "home": "OK Bedex 2",
-      "away": "ŽOK Lepoglava",
-      "status": "scheduled",
-      "result": null,
-      "sets": [],
-      "winner": null,
-      "scheduledAt": "2026-12-30T12:00",
-      "venue": null,
-      "referees": [],
-      "durationMinutes": null,
-      "note": null,
-      "clubTeams": []
     },
     {
       "id": "osvz-5073",
